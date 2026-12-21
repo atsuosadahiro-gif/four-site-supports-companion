@@ -4,6 +4,8 @@ Atsuo Sadahiro · [ORCID](https://orcid.org/0009-0007-0245-0426) · [Hexagon 261
 
 Version 1.0.0 includes the submitted main.tex. See the manuscript for proofs and the disclosure of AI assistance. These checks do not establish the theorems.
 
+[Zenodo archive v1.0.0](https://doi.org/10.5281/zenodo.25492695)
+
 ## Reproduction
 
 Extract QSPACE-Unification-P4-v1.0.0.zip. From the extracted directory first run `sha256sum -c SHA256SUMS`. Use Python 3.12 with assertions enabled.
